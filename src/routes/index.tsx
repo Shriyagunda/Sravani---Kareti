@@ -83,48 +83,53 @@ function Index() {
       </header>
 
       <main id="top">
-       <section className="mx-auto grid max-w-6xl items-start gap-12 px-6 pb-16 pt-12 md:grid-cols-[1.35fr_1fr] md:pt-16">
-          <div className="flex flex-col justify-start pt-4">
-            <p className="mb-6 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">Team Lead · Software Development · Project Management</p>
+      
+        <section className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 md:grid-cols-[1.15fr_0.85fr] md:gap-16 md:py-20">
+          <div className="flex flex-col justify-center">
+            <p className="mb-6 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
+              Team Lead · Software Development · Project Management
+            </p>
+
             <h1 className="font-display text-5xl leading-[1.05] tracking-tight md:text-7xl">
               Building ideas into <em className="text-primary">digital solutions.</em>
             </h1>
+
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted-foreground">
               I lead teams, translate business requirements and guide software projects from first idea to delivered result. Good technology isn't just code — it's solving problems together.
             </p>
+
             <div className="mt-10 flex flex-wrap gap-4">
-              <a href="#projects" className="rounded-md bg-primary px-6 py-3 font-medium text-primary-foreground transition-opacity hover:opacity-90">View my work</a>
-              <a href={LINKEDIN} target="_blank" rel="noreferrer" className="rounded-md border border-foreground/20 px-6 py-3 font-medium transition-colors hover:bg-muted">LinkedIn</a>
+              <a href="#projects" className="rounded-md bg-primary px-6 py-3 font-medium text-primary-foreground transition-opacity hover:opacity-90">
+                View my work
+              </a>
+              <a href={LINKEDIN} target="_blank" rel="noreferrer" className="rounded-md border border-foreground/20 px-6 py-3 font-medium transition-colors hover:bg-muted">
+                LinkedIn
+              </a>
             </div>
           </div>
-         <aside className="w-full overflow-hidden rounded-lg border border-border bg-card shadow-sm">
+
+          <aside className="w-full overflow-hidden rounded-lg border border-border bg-card shadow-sm">
+
             <img
   src="/sravani-profile.webp"
   alt="Sravani Kareti"
   className="w-full h-auto object-contain"
 />
-            <div className="p-8">
-            <dl className="space-y-6">
-              {[
-                ["Currently", "Team Lead, Quantum Digital Labs Pvt Ltd"],
-                ["Experience", "1–2 years professional"],
-                ["Based in", "Hyderabad, India"],
-                ["Phone", PHONE_DISPLAY, PHONE_TEL],
-                ["Focus", "Websites, CRM, ERP & custom software"],
-              ].map(([k, v, href]) => (
-                <div key={k}>
-                  <dt className="text-xs uppercase tracking-[0.18em] text-muted-foreground">{k}</dt>
-                  <dd className="mt-1 font-display text-lg">
-                    {href ? (
-                      <a href={href} className="transition-colors hover:text-primary">{v}</a>
-                    ) : (
-                      v
-                    )}
-                  </dd>
-                </div>
-              ))}
-            </dl>
+           
+            <div className="p-6">
+              <dl className="space-y-4">
+                {[
+                  ["Currently", "Team Lead, Quantum Digital Labs Pvt Ltd"],
+                  ["Experience", "1–2 years professional"],
+                ].map(([k, v]) => (
+                  <div key={k}>
+                    <dt className="text-xs uppercase tracking-[0.18em] text-muted-foreground">{k}</dt>
+                    <dd className="mt-1 font-display text-lg">{v}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
+
           </aside>
         </section>
 
