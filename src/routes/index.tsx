@@ -120,7 +120,7 @@ function Index() {
               <dl className="space-y-4">
                 {[
                   ["Currently", "Team Lead, Quantum Digital Labs Pvt Ltd"],
-                  ["Experience", "1–2 years professional"],
+                  ["Experience", "2 years professional"],
                 ].map(([k, v]) => (
                   <div key={k}>
                     <dt className="text-xs uppercase tracking-[0.18em] text-muted-foreground">{k}</dt>
